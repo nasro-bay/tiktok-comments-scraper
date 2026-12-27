@@ -1,0 +1,4 @@
+# One channel or video per line. Lines starting with # are ignored.
+# Copy this file to targets.txt, then run: python scrape.py --file targets.txt
+@tiktok
+https://www.tiktok.com/@bbcnews

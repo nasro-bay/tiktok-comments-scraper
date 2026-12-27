@@ -1,0 +1,7 @@
+data/
+targets.txt
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
